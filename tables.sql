@@ -36,7 +36,8 @@ CREATE TABLE users
     id     INTEGER PRIMARY KEY,
     name   TEXT    NOT NULL,
     admin  INTEGER NOT NULL DEFAULT 0 CHECK (admin IN (0, 1)),
-    locked INTEGER NOT NULL DEFAULT 0 CHECK (locked IN (0, 1))
+    locked INTEGER NOT NULL DEFAULT 0 CHECK (locked IN (0, 1)),
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
 CREATE TABLE user_auth
