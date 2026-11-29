@@ -63,7 +63,7 @@ INSERT INTO user_auth (id, username, password_hash) VALUES
                                                         (1, 'admin', '$argon2id$v=19$m=65536,t=3,p=4$OXUyYkJQOHRIbHRRMUZCbA$+DvSFODoaR/yxJeKz47oaQ'),
                                                         (2, 'alice', '$argon2id$v=19$m=65536,t=3,p=4$d1RJdHpZYXhWY1BJd1drYg$sUOhn3LQ0TFwUDW5k/rzIQ'),
                                                         (3, 'bob',   '$argon2id$v=19$m=65536,t=3,p=4$OXUyYkJQOHRIbHRRMUZCbA$/hAkOhHncV9XBhMHuM+UFw'),
-                                                        (4, 'chloe', '$argon2id$v=19$m=65536,t=3,p=4$OHZDS1d6alpKTEsza243VA$c++i3rZuZ0RQr0zwm4D4Jg';
+                                                        (4, 'chloe', '$argon2id$v=19$m=65536,t=3,p=4$OHZDS1d6alpKTEsza243VA$c++i3rZuZ0RQr0zwm4D4Jg');
 
 -- ========== COMMANDES D'EXEMPLE ==========
 INSERT INTO orders (id, user_id, total_price_cents, status, reservation_date) VALUES
