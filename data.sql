@@ -56,7 +56,7 @@ INSERT INTO users (id, name, admin, locked) VALUES
                                                 (1, 'Admin KFET', 1, 0),
                                                 (2, 'Alice Martin', 0, 0),
                                                 (3, 'Bob Durand',   0, 0),
-                                                (4, 'Chloé Dupont', 0, 1;
+                                                (4, 'Chloé Dupont', 0, 1);
 
 -- Remplace les hash par de vrais hash bcrypt/argon2id générés par ton appli
 INSERT INTO user_auth (id, username, password_hash) VALUES
